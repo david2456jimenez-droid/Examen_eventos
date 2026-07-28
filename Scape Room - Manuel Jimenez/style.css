@@ -1,0 +1,49 @@
+body{
+    background-image: url(img/2.svg);
+}
+.fondo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 3fr 1fr;
+    margin-top: 180px;
+}
+.fondo2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    justify-content: center;
+    margin-top: 100px;
+}
+.reloj{
+    margin-left: 320px;
+}
+.libro{
+    margin-top: -110px;
+    padding: 0 220px;
+}
+.usb{
+    margin-top: -440px;
+    padding: 0 202px;
+}
+.cuadro{
+    margin-left: 70px;
+}
+.pc{
+    margin-top: -570px;
+}
+.black h2{
+    color: yellow;
+}
+.black{
+    background-color: black;
+    width: 320px;
+    height: 900px;
+    margin-top: -150px;
+    color: white;
+    ul{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.mapa{
+    padding: 0 50px;
+}
